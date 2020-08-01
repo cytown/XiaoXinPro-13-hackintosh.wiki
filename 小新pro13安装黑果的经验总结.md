@@ -19,6 +19,37 @@
 
 ## 建议安装顺序
 
-1. 用原来系统的win10或者PE启动，修改bois里面的dvmt和cfglock，修改方法链接在[这里](https://derrors.cn/hackintosh/dvmt-cfglock.html)，但注意里面的**工具是错的**！正确的工具是这个：
+1. 用原来系统的win10或者PE启动，修改bois里面的dvmt和cfglock，修改方法链接在[这里](https://derrors.cn/hackintosh/dvmt-cfglock.html)，但注意里面的**工具是错的**！正确的工具是这个：[链接](https://pan.baidu.com/s/1x908jVkcG_DykO-GlKmbXg) 提取码: agxp
+
+1. 按照小兵的教程制作u盘，然后用[小兵的链接](https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/download/v2.1/Pro13_I7_Installer_DW1820A_and_UMIS_12-4-2019_by_.zip)里面解压出来替换制作好的u盘上的EFI
+
+1. 按照教程安装，注意要准备好一个usb的鼠标，因为中间会有没有触摸板的情况。安装到最后一步，复制u盘EFI文件到SSD上时，**注意要使用这个[小兵的文件](https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/download/v1.8/EFI-CLOVER-PRO13.zip)，而不是u盘上的EFI**。
+
+1. 安装好clover进入系统后，先不要着急登录apple，实际上也登录不上去。这时候可以使用[宪武的OC0729](https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/download/v2.1.9/EFI-OC06-PRO13_by_xianwu_0729.zip)这个解压出来，替换原来的EFI。注意如果你使用的是DW1820a网卡的话，因为宪武这个OC配置是没有相关设置的，这里就必须增加DW1820a相关的修改，以及PlatformInfo里面的Generic项目（可以用Hacktools获得）。
+
+1. 如果一切修改正确，可以进入小兵U盘上的PE，然后修改UEFI相关的信息，增加Opencore，指向/EFI/BOOT/BOOTx64.efi。移到第一项，就可以重启测试进入OC有没有问题了。
+
+1. 如果要安装双系统，安装步骤如下：
+
+   1. 在mac里面切割分区，增加一个fat分区（或者exfat都行，主要是分出你需要安装windows的大小
+
+   1. 进入u盘上的PE，用pe里面的diskgenie把刚才分出来的分区格式化成ntfs，注意不要弄错分区，然后把win10的安装iso放到这个ntfs上
+
+   1. 加载win10的安装iso，然后开始安装，一切应该就比较顺利了
+
+   1. 安装好win10后（注意网卡驱动使用[dell的驱动](https://pan.baidu.com/s/1B2eh6X42Bw7zo8-lxtmnvA) 提取码: rb55) ，然后去联想官网下载联想的一键驱动
+
+   1. 重启进入PE，然后uefi设置里面恢复原来的Opencore，最后看是否能正常进入mac
+
+   1. 进入mac前，使用uefi shell工具执行下面的命令
+
+       > FS0:
+       >
+       > map > map.txt
+
+   1. 进入mac后修改efi下的oc/config.plist，增加windows的登录项，Path填写EFI根目录下map.txt里面的第一项，然后后面增加/\EFI\Microsoft\Boot\bootmgfw.efi
+
+   1. 双系统就此完成了
+
 
 
