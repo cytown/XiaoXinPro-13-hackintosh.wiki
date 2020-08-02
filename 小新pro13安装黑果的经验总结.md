@@ -55,5 +55,5 @@
    1. 双系统就此完成了
 
 
-
+## 大家有什么需要讨论的，可以到[Issues](https://github.com/cytown/XiaoXinPro-13-hackintosh/issues)中讨论
 
