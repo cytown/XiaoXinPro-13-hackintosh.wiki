@@ -20,7 +20,7 @@
 
 ## 建议安装顺序
 
-1. 用原来系统的win10或者PE启动，修改bois里面的dvmt和cfglock，修改方法链接在[这里](https://derrors.cn/hackintosh/dvmt-cfglock.html)，但注意里面的**工具是错的**！正确的工具是这个：[链接](https://pan.baidu.com/s/1x908jVkcG_DykO-GlKmbXg) 提取码: agxp
+1. 用原来系统的win10或者PE启动，修改bois里面的dvmt和cfglock，修改方法链接在[这里](https://derrors.cn/hackintosh/dvmt-cfglock.html)，但注意里面的**工具是错的**！正确的工具是这个：[工具链接](https://github.com/cytown/XiaoXinPro-13-hackintosh/releases/download/v.0.0.0/h2ouve.zip) [网盘链接](https://pan.baidu.com/s/1x908jVkcG_DykO-GlKmbXg) 提取码: agxp
 
 1. 按照小兵的教程制作u盘，然后用[小兵的链接](https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/download/v2.1/Pro13_I7_Installer_DW1820A_and_UMIS_12-4-2019_by_.zip)里面解压出来替换制作好的u盘上的EFI
 
@@ -46,14 +46,15 @@
 
    1. 进入mac前，使用uefi shell工具执行下面的命令
 
-       > FS0:
-       >
-       > map > map.txt
+   ```
+   FS0:
+   map > map.txt
+   ```
 
    1. 进入mac后修改efi下的oc/config.plist，增加windows的登录项，Path填写EFI根目录下map.txt里面的第一项，然后后面增加/\EFI\Microsoft\Boot\bootmgfw.efi
 
    1. 双系统就此完成了
 
 
-## 大家有什么需要讨论的，可以到[Issues](https://github.com/cytown/XiaoXinPro-13-hackintosh/issues)中讨论
+### 大家有什么需要讨论的，可以到[Issues](https://github.com/cytown/XiaoXinPro-13-hackintosh/issues)中讨论
 
