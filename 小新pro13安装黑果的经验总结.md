@@ -46,10 +46,10 @@
 
    1. 进入mac前，使用uefi shell工具执行下面的命令
 
-   ```
-   FS0:
-   map > map.txt
-   ```
+      ```
+      FS0:
+      map > map.txt
+      ```
 
    1. 进入mac后修改efi下的oc/config.plist，增加windows的登录项，Path填写EFI根目录下map.txt里面的第一项，然后后面增加/\EFI\Microsoft\Boot\bootmgfw.efi
 
