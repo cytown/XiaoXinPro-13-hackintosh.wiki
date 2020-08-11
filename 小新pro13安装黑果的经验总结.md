@@ -26,7 +26,7 @@
 
 1. 按照教程安装，注意要准备好一个usb的鼠标，因为中间会有没有触摸板的情况。安装到最后一步，复制u盘EFI文件到SSD上时，**注意要使用这个[小兵的文件](https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/download/v1.8/EFI-CLOVER-PRO13.zip)，而不是u盘上的EFI**。
 
-1. 安装好clover进入系统后，先不要着急登录apple，实际上也登录不上去。这时候可以使用[宪武的OC0729](https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/download/v2.1.9/EFI-OC06-PRO13_by_xianwu_0729.zip)这个解压出来，替换原来的EFI。注意如果你使用的是DW1820a网卡的话，因为宪武这个OC配置是没有相关设置的，这里就必须增加DW1820a相关的修改，以及PlatformInfo里面的Generic项目（可以用Hacktools获得）。
+1. 安装好clover进入系统后，先不要着急登录apple，实际上也登录不上去。这时候可以使用[宪武的OC0803](https://github.com/daliansky/XiaoXinPro-13-hackintosh/releases/download/v2.2.0/EFI-OC06-PRO13-1820A.zip)这个解压出来，替换原来的EFI。 ~~注意如果你使用的是DW1820a网卡的话，因为宪武这个OC配置是没有相关设置的，这里就必须增加DW1820a相关的修改~~ （更新）宪武这个配置是包含了1820A的设置，只需要修改PlatformInfo里面的Generic项目（可以用Hacktools获得）。
 
 1. 如果一切修改正确，可以进入小兵U盘上的PE，然后修改UEFI相关的信息，增加Opencore，指向/EFI/BOOT/BOOTx64.efi。移到第一项，就可以重启测试进入OC有没有问题了。
 
