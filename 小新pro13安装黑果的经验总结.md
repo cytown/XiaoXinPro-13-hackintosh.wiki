@@ -56,5 +56,8 @@
    1. 双系统就此完成了
 
 
+## 更新
+* QQ群有人提供方法，说0400A53E可以不会开机花屏，需要修改framebuffer相关设置，[远景论坛原帖](http://bbs.pcbeta.com/viewthread-1866308-1-1.html)。但经过我测试，是会导致开机不断重启，看日志，还是framebuffer相关设置错误，问了下QQ群，据回复说是可能需要测试版bios，我的并不是。如果是测试版bios的朋友可以去试试。
+
 ### 大家有什么需要讨论的，可以到[Issues](https://github.com/cytown/XiaoXinPro-13-hackintosh/issues)中讨论
 
