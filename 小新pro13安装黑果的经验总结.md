@@ -61,3 +61,4 @@
 
 ### 大家有什么需要讨论的，可以到[Issues](https://github.com/cytown/XiaoXinPro-13-hackintosh/issues)中讨论
 
+### 放个短链接： http://suo.im/6etLsl
